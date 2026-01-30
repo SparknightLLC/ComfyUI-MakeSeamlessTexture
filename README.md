@@ -2,7 +2,7 @@
 
 A set of nodes for [ComfyUI](https://github.com/comfyanonymous/ComfyUI) that turn images into seamless textures and build tiled previews.
 
-![workflow_comparison](workflows/comparison.png)
+![workflow_comparison](example_workflows/comparison.png)
 
 The "radial mask" mode is particularly useful for e.g. preparing game assets. It is inspired by the closed-source technique of the following free web tool:
 
