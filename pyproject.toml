@@ -1,0 +1,14 @@
+# pyproject.toml
+[project]
+name = "comfyui-makeseamlesstexture" # Unique identifier for your node. Immutable after creation.
+description = "Turn images into seamless textures and build tiled previews. Unique radial mask method available."
+version = "0.0.1" # Custom node version. Must be semantically versioned.
+license = { file = "LICENSE.txt" }
+dependencies  = [] # Filled in from requirements.txt
+
+[project.urls]
+Repository = "https://github.com/SparknightLLC/ComfyUI-MakeSeamlessTexture"
+
+[tool.comfy]
+PublisherId = "sparknight" # TODO (fill in Publisher ID from Comfy Registry Website).
+DisplayName = "ComfyUI-MakeSeamlessTexture" # Display name for the Custom Node. Can be changed later.
